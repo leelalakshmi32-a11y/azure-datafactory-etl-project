@@ -1,0 +1,24 @@
+{
+	"name": "TR_Incremental_Daily",
+	"properties": {
+		"annotations": [],
+		"runtimeState": "Started",
+		"pipelines": [
+			{
+				"pipelineReference": {
+					"referenceName": "PL_Incremental_Load",
+					"type": "PipelineReference"
+				}
+			}
+		],
+		"type": "ScheduleTrigger",
+		"typeProperties": {
+			"recurrence": {
+				"frequency": "Minute",
+				"interval": 1,
+				"startTime": "2026-07-27T18:19:00",
+				"timeZone": "India Standard Time"
+			}
+		}
+	}
+}

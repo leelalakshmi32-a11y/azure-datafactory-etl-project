@@ -1,0 +1,15 @@
+{
+	"name": "adf-leela001",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "8ec98df7-12f4-4b3a-9675-d4d235cb853b",
+		"tenantId": "3d678de1-3437-438a-9622-fd78ff6ad723"
+	}
+}
