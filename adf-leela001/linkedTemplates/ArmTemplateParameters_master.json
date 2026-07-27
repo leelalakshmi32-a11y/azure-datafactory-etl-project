@@ -1,0 +1,33 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adf-leela001"
+		},
+		"AzureDataLakeStorage1_accountKey": {
+			"value": ""
+		},
+		"LS_SQLServer_password": {
+			"value": ""
+		},
+		"AzureDataLakeStorage1_properties_typeProperties_url": {
+			"value": "https://stleela001.dfs.core.windows.net/"
+		},
+		"LS_SQLServer_properties_typeProperties_server": {
+			"value": "LEELA"
+		},
+		"LS_SQLServer_properties_typeProperties_database": {
+			"value": "RetailDW"
+		},
+		"LS_SQLServer_properties_typeProperties_userName": {
+			"value": "adfuser"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}
